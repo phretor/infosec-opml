@@ -6,9 +6,20 @@
 - Linux kernel CVE announcements (01 🚨 Alerts & Advisories)
 - Matthew Garrett's Blog (03 🔐 Platform, Firmware & RoT)
 - Semiconductor Engineering - Security (03 🔐 Platform, Firmware & RoT)
+- AI as Normal Technology (22 💻 Tech, AI & Science)
+- Ahead of AI (22 💻 Tech, AI & Science)
+- Don't Worry About the Vase (22 💻 Tech, AI & Science)
+- Dwarkesh Podcast (22 💻 Tech, AI & Science)
+- Import AI (22 💻 Tech, AI & Science)
+- Interconnects AI (22 💻 Tech, AI & Science)
+- Latent Space (22 💻 Tech, AI & Science)
+- Marcus on AI (22 💻 Tech, AI & Science)
+- One Useful Thing (22 💻 Tech, AI & Science)
+- SemiAnalysis (22 💻 Tech, AI & Science)
+- Understanding AI (22 💻 Tech, AI & Science)
 
 ### Net result
-- 794 feeds across 24 nonempty flat folders
+- 805 feeds across 24 nonempty flat folders
 
 ## 2026-11-23
 

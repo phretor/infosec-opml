@@ -740,6 +740,8 @@
     <outline text="22 💻 Tech, AI &amp; Science">
       <outline text="!important" title="!important" type="rss" xmlUrl="https://mattfrisbie.substack.com/feed" htmlUrl="https://mattfrisbie.substack.com"></outline>
       <outline text="9to5Mac" title="9to5Mac" type="rss" xmlUrl="https://9to5mac.com/feed/" htmlUrl="https://9to5mac.com/"></outline>
+      <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com/"></outline>
+      <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" htmlUrl="https://www.normaltech.ai/"></outline>
       <outline text="AI News by Latent Space" title="AI News by Latent Space" type="rss" xmlUrl="https://latent.space/feeds/news.xml" htmlUrl="https://latent.space/"></outline>
       <outline text="Anthropic Engineering" title="Anthropic Engineering" type="rss" xmlUrl="https://rsshub.isrss.com/anthropic/engineering" htmlUrl="https://www.anthropic.com/engineering"></outline>
       <outline text="Anthropic News" title="Anthropic News" type="rss" xmlUrl="https://rsshub.isrss.com/anthropic/news" htmlUrl="https://www.anthropic.com/news"></outline>
@@ -756,7 +758,9 @@
       <outline text="Debian News" title="Debian News" type="rss" xmlUrl="https://www.debian.org/News/news" htmlUrl="https://www.debian.org/News/"></outline>
       <outline text="Den Delimarsky" title="Den Delimarsky" type="rss" xmlUrl="https://den.dev/index.xml" htmlUrl="https://den.dev/"></outline>
       <outline text="Digital Journal" title="Digital Journal" type="rss" xmlUrl="https://www.digitaljournal.com/feed" htmlUrl="https://www.digitaljournal.com/"></outline>
+      <outline text="Don't Worry About the Vase" title="Don't Worry About the Vase" type="rss" xmlUrl="https://thezvi.substack.com/feed" htmlUrl="https://thezvi.substack.com/"></outline>
       <outline text="Drew DeVault's blog" title="Drew DeVault's blog" type="rss" xmlUrl="https://drewdevault.com/blog/index.xml" htmlUrl="https://drewdevault.com/"></outline>
+      <outline text="Dwarkesh Podcast" title="Dwarkesh Podcast" type="rss" xmlUrl="https://www.dwarkesh.com/feed" htmlUrl="https://www.dwarkesh.com/"></outline>
       <outline text="Electronics" title="Electronics" type="rss" xmlUrl="https://www.mdpi.com/rss/journal/electronics" htmlUrl="https://www.mdpi.com/journal/electronics"></outline>
       <outline text="Eli Bendersky's website" title="Eli Bendersky's website" type="rss" xmlUrl="https://eli.thegreenplace.net/feeds/all.atom.xml" htmlUrl="https://eli.thegreenplace.net/"></outline>
       <outline text="Engadget - Technology News &amp; Expert Reviews" title="Engadget - Technology News &amp; Expert Reviews" type="rss" xmlUrl="https://www.engadget.com/rss.xml" htmlUrl="https://www.engadget.com/"></outline>
@@ -769,15 +773,19 @@
       <outline text="Hacker News" title="Hacker News" type="rss" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com/"></outline>
       <outline text="HotHardware.com News Rss Feed" title="HotHardware.com News Rss Feed" type="rss" xmlUrl="https://hothardware.com/rss" htmlUrl="https://hothardware.com/rss"></outline>
       <outline text="Hugging Face - Blog" title="Hugging Face - Blog" type="rss" xmlUrl="https://huggingface.co/blog/feed.xml" htmlUrl="https://huggingface.co/blog"></outline>
+      <outline text="Import AI" title="Import AI" type="rss" xmlUrl="https://importai.substack.com/feed" htmlUrl="https://importai.substack.com/"></outline>
+      <outline text="Interconnects AI" title="Interconnects AI" type="rss" xmlUrl="https://www.interconnects.ai/feed" htmlUrl="https://www.interconnects.ai/"></outline>
       <outline text="Interesting Engineering" title="Interesting Engineering" type="rss" xmlUrl="https://interestingengineering.com/feed" htmlUrl="https://interestingengineering.com/"></outline>
       <outline text="Jorenar --blog" title="Jorenar --blog" type="rss" xmlUrl="https://jorenar.com/feed.xml" htmlUrl="https://jorenar.com/blog/"></outline>
       <outline text="Julia Evans" title="Julia Evans" type="rss" xmlUrl="https://jvns.ca/atom.xml" htmlUrl="https://jvns.ca/"></outline>
+      <outline text="Latent Space" title="Latent Space" type="rss" xmlUrl="https://latent.space/feed" htmlUrl="https://www.latent.space/"></outline>
       <outline text="Level Up Coding - Medium" title="Level Up Coding - Medium" type="rss" xmlUrl="https://levelup.gitconnected.com/feed" htmlUrl="https://levelup.gitconnected.com?source=rss----5517fd7b58a6---4"></outline>
       <outline text="Luca Cavallin" title="Luca Cavallin" type="rss" xmlUrl="https://www.lucavallin.com/feed.xml" htmlUrl="https://www.lucavallin.com"></outline>
       <outline text="lupyuen" title="lupyuen" type="rss" xmlUrl="https://lupyuen.github.io/rss.xml" htmlUrl="https://lupyuen.github.io"></outline>
       <outline text="MacRumors: Mac News and Rumors - Front Page" title="MacRumors: Mac News and Rumors - Front Page" type="rss" xmlUrl="https://www.macrumors.com/macrumors.xml" htmlUrl="https://www.macrumors.com/"></outline>
       <outline text="MakeLinux" title="MakeLinux" type="rss" xmlUrl="https://makelinux.github.io/feed.xml" htmlUrl="https://makelinux.github.io/"></outline>
       <outline text="Mara's Blog" title="Mara's Blog" type="rss" xmlUrl="https://blog.m-ou.se/index.xml" htmlUrl="https://blog.m-ou.se/"></outline>
+      <outline text="Marcus on AI" title="Marcus on AI" type="rss" xmlUrl="https://garymarcus.substack.com/feed" htmlUrl="https://garymarcus.substack.com/"></outline>
       <outline text="Mashable" title="Mashable" type="rss" xmlUrl="http://feeds.mashable.com/Mashable" htmlUrl="https://mashable.com/"></outline>
       <outline text="MaskRay" title="MaskRay" type="rss" xmlUrl="https://maskray.me/blog/atom.xml" htmlUrl="https://maskray.me/blog/"></outline>
       <outline text="mcyoung" title="mcyoung" type="rss" xmlUrl="https://mcyoung.xyz/feed.xml" htmlUrl="https://mcyoung.xyz/"></outline>
@@ -787,6 +795,7 @@
       <outline text="NYT &gt; Technology" title="NYT &gt; Technology" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml" htmlUrl="https://www.nytimes.com/section/technology"></outline>
       <outline text="oddlama's blog" title="oddlama's blog" type="rss" xmlUrl="https://oddlama.org/atom.xml" htmlUrl="https://oddlama.org"></outline>
       <outline text="offlinemark" title="offlinemark" type="rss" xmlUrl="https://offlinemark.com/feed/" htmlUrl="https://offlinemark.com/"></outline>
+      <outline text="One Useful Thing" title="One Useful Thing" type="rss" xmlUrl="https://www.oneusefulthing.org/feed" htmlUrl="https://www.oneusefulthing.org/"></outline>
       <outline text="OpenAI News" title="OpenAI News" type="rss" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news"></outline>
       <outline text="OpenAI Research" title="OpenAI Research" type="rss" xmlUrl="https://rsshub.isrss.com/openai/research" htmlUrl="https://openai.com/research/index"></outline>
       <outline text="Ori's blog" title="Ori's blog" type="rss" xmlUrl="https://ivanorsolic.github.io/index.xml" htmlUrl="https://ivanorsolic.github.io/"></outline>
@@ -800,6 +809,7 @@
       <outline text="Science - Ars Technica" title="Science - Ars Technica" type="rss" xmlUrl="https://feeds.arstechnica.com/arstechnica/science" htmlUrl="https://arstechnica.com/"></outline>
       <outline text="Science Latest" title="Science Latest" type="rss" xmlUrl="https://www.wired.com/feed/category/science/latest/rss" htmlUrl="https://www.wired.com/"></outline>
       <outline text="Security in Netflix TechBlog on Medium" title="Security in Netflix TechBlog on Medium" type="rss" xmlUrl="https://medium.com/feed/netflix-techblog/tagged/security" htmlUrl="https://netflixtechblog.com/tagged/security?source=rss----2615bd06b42e--security"></outline>
+      <outline text="SemiAnalysis" title="SemiAnalysis" type="rss" xmlUrl="https://newsletter.semianalysis.com/feed" htmlUrl="https://newsletter.semianalysis.com/"></outline>
       <outline text="Silicon Republic" title="Silicon Republic" type="rss" xmlUrl="https://www.siliconrepublic.com/feed" htmlUrl="https://www.siliconrepublic.com/"></outline>
       <outline text="Slashdot" title="Slashdot" type="rss" xmlUrl="https://rss.slashdot.org/Slashdot/slashdotMain" htmlUrl="https://slashdot.org/"></outline>
       <outline text="SonicTK" title="SonicTK" type="rss" xmlUrl="https://sonictk.com/index.xml" htmlUrl="http://www.sonictk.com/"></outline>
@@ -820,6 +830,7 @@
       <outline text="Time News" title="Time News" type="rss" xmlUrl="https://time.news/feed" htmlUrl="https://time.news/"></outline>
       <outline text="Tristan Hume" title="Tristan Hume" type="rss" xmlUrl="https://thume.ca/atom.xml" htmlUrl="https://thume.ca"></outline>
       <outline text="Ubuntu blog" title="Ubuntu blog" type="rss" xmlUrl="https://blog.ubuntu.com/feed" htmlUrl="https://ubuntu.com//blog/feed"></outline>
+      <outline text="Understanding AI" title="Understanding AI" type="rss" xmlUrl="https://www.understandingai.org/feed" htmlUrl="https://www.understandingai.org/"></outline>
       <outline text="Uros Popovic" title="Uros Popovic" type="rss" xmlUrl="https://popovicu.com/rss.xml" htmlUrl="https://popovicu.com/"></outline>
       <outline text="Welcome to the Mike’s homepage!" title="Welcome to the Mike’s homepage!" type="rss" xmlUrl="https://krinkinmu.github.io/feed.xml" htmlUrl="https://krinkinmu.github.io/"></outline>
       <outline text="What every SRE should know on Viacheslav Biriukov" title="What every SRE should know on Viacheslav Biriukov" type="rss" xmlUrl="https://biriukov.dev/index.xml" htmlUrl="https://biriukov.dev/"></outline>
