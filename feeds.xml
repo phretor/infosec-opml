@@ -12,6 +12,7 @@
       <outline text="Cyber Security Advisories - MS-ISAC" title="Cyber Security Advisories - MS-ISAC" type="rss" xmlUrl="https://www.cisecurity.org/feed/advisories" htmlUrl="https://www.cisecurity.org/feed/advisories"></outline>
       <outline text="FortiGuard Labs | FortiGuard Center - IR Advisories" title="FortiGuard Labs | FortiGuard Center - IR Advisories" type="rss" xmlUrl="https://filestore.fortinet.com/fortiguard/rss/ir.xml" htmlUrl="https://fortiguard.fortinet.com/rss/ir.xml"></outline>
       <outline text="Full Disclosure" title="Full Disclosure" type="rss" xmlUrl="https://seclists.org/rss/fulldisclosure.rss" htmlUrl="https://seclists.org/#fulldisclosure"></outline>
+      <outline text="Linux kernel CVE announcements" title="Linux kernel CVE announcements" type="rss" xmlUrl="https://lore.kernel.org/linux-cve-announce/new.atom" htmlUrl="https://lore.kernel.org/linux-cve-announce/"></outline>
       <outline text="NCSC-FI vulnerabilities summary 2026-08-17" title="NCSC-FI vulnerabilities summary 2026-08-17" type="rss" xmlUrl="https://www.kyberturvallisuuskeskus.fi/sites/default/files/rss/vulns.xml" htmlUrl="https://ncsc.fi/"></outline>
       <outline text="Red Hat Security" title="Red Hat Security" type="rss" xmlUrl="https://www.redhat.com/en/rss/blog/channel/security" htmlUrl="https://www.redhat.com/en/rss/blog/channel/security"></outline>
       <outline text="Siemens ProductCERT Security Advisories" title="Siemens ProductCERT Security Advisories" type="rss" xmlUrl="https://cert-portal.siemens.com/productcert/rss/advisories.atom" htmlUrl="https://cert-portal.siemens.com/productcert/rss/advisories.atom"></outline>
@@ -63,6 +64,7 @@
       <outline text="Ken Shirriff's blog" title="Ken Shirriff's blog" type="rss" xmlUrl="https://www.righto.com/feeds/posts/default" htmlUrl="http://www.righto.com/"></outline>
       <outline text="Low-level adventures" title="Low-level adventures" type="rss" xmlUrl="https://0x434b.dev/rss/" htmlUrl="https://0x434b.dev/"></outline>
       <outline text="lowRISC" title="lowRISC" type="rss" xmlUrl="https://lowrisc.org/feed/" htmlUrl="https://lowrisc.org/"></outline>
+      <outline text="Matthew Garrett's Blog" title="Matthew Garrett's Blog" type="rss" xmlUrl="https://codon.org.uk/~mjg59/blog/index.xml" htmlUrl="https://codon.org.uk/~mjg59/blog/"></outline>
       <outline text="mutur4's GitHub repositories" title="mutur4's GitHub repositories" type="rss" xmlUrl="https://rsshub.isrss.com/github/repos/mutur4" htmlUrl="https://github.com/mutur4"></outline>
       <outline text="Oxide Computer Company Blog" title="Oxide Computer Company Blog" type="rss" xmlUrl="https://oxide.computer/blog/feed" htmlUrl="https://oxide.computer/"></outline>
       <outline text="phi1010's blog" title="phi1010's blog" type="rss" xmlUrl="https://phi1010.github.io/feed.xml" htmlUrl="https://phi1010.github.io/"></outline>
@@ -71,6 +73,7 @@
       <outline text="RISC-V International" title="RISC-V International" type="rss" xmlUrl="https://riscv.org/feed/" htmlUrl="https://riscv.org/"></outline>
       <outline text="Satoshi’s notes" title="Satoshi’s notes" type="rss" xmlUrl="https://tandasat.github.io/blog/feed.xml" htmlUrl="https://tandasat.github.io/blog/"></outline>
       <outline text="Security | DMA | Hacking" title="Security | DMA | Hacking" type="rss" xmlUrl="https://blog.frizk.net/atom.xml" htmlUrl="https://blog.frizk.net/"></outline>
+      <outline text="Semiconductor Engineering - Security" title="Semiconductor Engineering - Security" type="rss" xmlUrl="https://semiengineering.com/category/security/feed/" htmlUrl="https://semiengineering.com/category/security/"></outline>
       <outline text="Taszk Labs on taszk.io labs" title="Taszk Labs on taszk.io labs" type="rss" xmlUrl="https://labs.taszk.io/index.xml" htmlUrl="https://labs.taszk.io/"></outline>
       <outline text="White Knight Labs" title="White Knight Labs" type="rss" xmlUrl="https://whiteknightlabs.com/feed/" htmlUrl="https://whiteknightlabs.com"></outline>
     </outline>

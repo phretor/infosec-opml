@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-06
+
+### Added
+- Linux kernel CVE announcements (01 🚨 Alerts & Advisories)
+- Matthew Garrett's Blog (03 🔐 Platform, Firmware & RoT)
+- Semiconductor Engineering - Security (03 🔐 Platform, Firmware & RoT)
+
+### Net result
+- 794 feeds across 24 nonempty flat folders
+
 ## 2026-11-23
 
 ### Added
