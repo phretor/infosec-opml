@@ -820,6 +820,7 @@
       <outline text="Techmeme" title="Techmeme" type="rss" xmlUrl="https://www.techmeme.com/index.xml" htmlUrl="https://www.techmeme.com/"></outline>
       <outline text="TechSpot" title="TechSpot" type="rss" xmlUrl="https://www.techspot.com/backend.xml" htmlUrl="https://www.techspot.com/"></outline>
       <outline text="The Duo Blog" title="The Duo Blog" type="rss" xmlUrl="https://duo.com/feed" htmlUrl="https://duo.com/"></outline>
+      <outline text="The Elec" title="The Elec" type="rss" xmlUrl="https://www.thelec.net/rss/allArticle.xml" htmlUrl="https://www.thelec.net"></outline>
       <outline text="The GitHub Blog" title="The GitHub Blog" type="rss" xmlUrl="https://github.blog/feed/" htmlUrl="https://github.blog/"></outline>
       <outline text="The Good Penguin" title="The Good Penguin" type="rss" xmlUrl="https://www.thegoodpenguin.co.uk/feed/" htmlUrl="https://www.thegoodpenguin.co.uk"></outline>
       <outline text="The Loop" title="The Loop" type="rss" xmlUrl="https://www.loopinsight.com/feed/" htmlUrl="https://www.loopinsight.com/"></outline>
