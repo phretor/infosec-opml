@@ -3,6 +3,38 @@
 ## 2026-12-08
 
 ### Added
+- Al Jazeera – Breaking News, World News and Video from Al Jazeera (25 🌍 World, EU & Wires)
+- BBC News (25 🌍 World, EU & Wires)
+- DER SPIEGEL - International (25 🌍 World, EU & Wires)
+- Deutsche Welle (25 🌍 World, EU & Wires)
+- EUobserver (25 🌍 World, EU & Wires)
+- European Council on Foreign Relations (25 🌍 World, EU & Wires)
+- Finance & economics (25 🌍 World, EU & Wires)
+- Foreign Policy (25 🌍 World, EU & Wires)
+- International homepage (25 🌍 World, EU & Wires)
+- Latest News From Euronews | Euronews RSS (25 🌍 World, EU & Wires)
+- Le Monde.fr - Actualités et Infos en France et dans le monde (25 🌍 World, EU & Wires)
+- NPR Topics: World (25 🌍 World, EU & Wires)
+- NYT > World News (25 🌍 World, EU & Wires)
+- POLITICO (25 🌍 World, EU & Wires)
+- World news | The Guardian (25 🌍 World, EU & Wires)
+- Corriere.it - Homepage (26 🇮🇹 Italy)
+- Corriere.it - Politica (26 🇮🇹 Italy)
+- Il Post (26 🇮🇹 Italy)
+- Il Sole 24 ORE - Finanza (26 🇮🇹 Italy)
+- Il Sole 24 ORE - Homepage (26 🇮🇹 Italy)
+- Il Sole 24 ORE - Italia (26 🇮🇹 Italy)
+- Primo piano ANSA - ANSA.it (26 🇮🇹 Italy)
+- RSS di Economia  - ANSA.it (26 🇮🇹 Italy)
+- RSS di Mondo  - ANSA.it (26 🇮🇹 Italy)
+- RSS di Politica  - ANSA.it (26 🇮🇹 Italy)
+
+### Net result
+- 832 feeds across 26 nonempty flat folders
+
+## 2026-12-08
+
+### Added
 - Zeront - Vulnerability Radar by SecuScan (01 🚨 Alerts & Advisories)
 
 ### Net result
