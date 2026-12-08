@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-08
+
+### Added
+- Zeront - Vulnerability Radar by SecuScan (01 🚨 Alerts & Advisories)
+
+### Net result
+- 807 feeds across 24 nonempty flat folders
+
 ## 2026-12-07
 
 ### Added
