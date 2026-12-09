@@ -367,6 +367,7 @@
       <outline text="Home on gatari's blog" title="Home on gatari's blog" type="rss" xmlUrl="https://gatari.dev/index.xml" htmlUrl="http://gatari.dev/"></outline>
       <outline text="ICHI — Critical vulnerability advisories" title="ICHI — Critical vulnerability advisories" type="rss" xmlUrl="https://ichi.global/api/alerts" htmlUrl="https://ichi.global/alert"></outline>
       <outline text="Intel 471 Blog" title="Intel 471 Blog" type="rss" xmlUrl="https://intel471.com/blog/feed" htmlUrl="https://www.intel471.com/blog"></outline>
+      <outline text="Intezer Research" title="Intezer Research" type="rss" xmlUrl="https://research.intezer.com/blog/index.xml" htmlUrl="https://research.intezer.com/blog/"></outline>
       <outline text="jm33_ng" title="jm33_ng" type="rss" xmlUrl="https://jm33.me/feeds/all.atom.xml" htmlUrl="https://jm33.me/"></outline>
       <outline text="klezVirus" title="klezVirus" type="rss" xmlUrl="https://klezvirus.github.io/feed.xml" htmlUrl="https://klezvirus.github.io/"></outline>
       <outline text="Krebs on Security" title="Krebs on Security" type="rss" xmlUrl="https://krebsonsecurity.com/feed/" htmlUrl="https://krebsonsecurity.com/"></outline>
