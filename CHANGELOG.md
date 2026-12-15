@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-15
+
+### Added
+- AWS Machine Learning Blog (22 💻 Tech, AI & Science)
+- Ai2 (22 💻 Tech, AI & Science)
+- Apple Machine Learning Research (22 💻 Tech, AI & Science)
+- Google DeepMind (22 💻 Tech, AI & Science)
+- Google Research (22 💻 Tech, AI & Science)
+- Microsoft Research (22 💻 Tech, AI & Science)
+- Mistral AI (22 💻 Tech, AI & Science)
+- NVIDIA Blog (22 💻 Tech, AI & Science)
+
+### Net result
+- 815 feeds across 24 nonempty flat folders
+
 ## 2026-12-08
 
 ### Added
