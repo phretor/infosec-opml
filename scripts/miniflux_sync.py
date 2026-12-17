@@ -249,6 +249,14 @@ def _format_feed_bullet(f: Feed) -> str:
     return f"- {f.name} ({f.folder})"
 
 
+_DATE_HEADING_RE = re.compile(r"^## (\d{4}-\d{2}-\d{2})\s*$")
+_SUBSECTION_HEADING_RE = re.compile(r"^### (.+?)\s*$")
+# Order emitted by build_changelog_entry. Unknown subsections keep their place.
+_CANONICAL_SUBSECTIONS = ("Added", "Removed", "Net result")
+# The count after this sync. It is a snapshot, not a list that grows.
+_REPLACED_SUBSECTIONS = frozenset({"Net result"})
+
+
 def build_changelog_entry(
     sync_date: date_type,
     added: tuple[Feed, ...],
@@ -275,13 +283,173 @@ def build_changelog_entry(
 
 
 def prepend_changelog(changelog_text: str, entry: str) -> str:
-    """Insert a new entry just under the top-level '# Changelog' header."""
+    """Insert an entry under the '# Changelog' header.
+
+    When the entry's date heading is already present, merge its subsections
+    into that section so the file keeps a single heading for the date.
+    Existing Added and Removed lines stay, and lines already listed are not
+    written again. Net result is replaced with this sync's count. Merging the
+    same entry again leaves the text unchanged. With no heading for that date,
+    the entry is prepended as before.
+    """
+    sync_date = _changelog_entry_date(entry)
+    if sync_date is not None:
+        merged = _merge_into_date_section(changelog_text, sync_date, entry)
+        if merged is not None:
+            return merged
+    return _prepend_new_changelog_entry(changelog_text, entry)
+
+
+def _changelog_entry_date(entry: str) -> str | None:
+    for line in entry.splitlines():
+        match = _DATE_HEADING_RE.match(line)
+        if match:
+            return match.group(1)
+        if line.strip():
+            return None
+    return None
+
+
+def _prepend_new_changelog_entry(changelog_text: str, entry: str) -> str:
+    """Insert ``entry`` immediately after the '# Changelog' header."""
     header_match = re.match(r"(#\s+Changelog\s*\n+)", changelog_text)
     if not header_match:
         return f"# Changelog\n\n{entry}\n{changelog_text}"
     header = header_match.group(1)
     rest = changelog_text[header_match.end() :]
     return f"{header}{entry}\n{rest}"
+
+
+def _merge_into_date_section(changelog_text: str, sync_date: str, entry: str) -> str | None:
+    """Merge ``entry`` into the first ``## sync_date`` section.
+
+    Returns None when that heading is absent so the caller can prepend.
+    """
+    lines = changelog_text.splitlines(keepends=True)
+    start = None
+    for index, line in enumerate(lines):
+        match = _DATE_HEADING_RE.match(line.rstrip("\r\n"))
+        if match and match.group(1) == sync_date:
+            start = index
+            break
+    if start is None:
+        return None
+
+    end = len(lines)
+    for index in range(start + 1, len(lines)):
+        if lines[index].rstrip("\r\n").startswith("## "):
+            end = index
+            break
+
+    section = "".join(lines[start:end])
+    merged_section = _merge_section_text(section, entry, sync_date)
+    if merged_section == section:
+        return changelog_text
+    prefix = "".join(lines[:start])
+    suffix = "".join(lines[end:])
+    return prefix + merged_section + suffix
+
+
+def _merge_section_text(section: str, entry: str, sync_date: str) -> str:
+    preamble, existing = _parse_section(section)
+    _, incoming = _parse_section(entry)
+    merged = _merge_subsections(existing, incoming)
+    if merged == existing:
+        return section
+    return _render_section(sync_date, preamble, merged)
+
+
+def _parse_section(text: str) -> tuple[str, list[tuple[str, list[str]]]]:
+    """Return the text before the first ``###`` heading, and the subsections.
+
+    The ``##`` date line is dropped. Trailing blank lines on a subsection are
+    separators, not content.
+    """
+    without_heading = re.sub(r"^## [^\n]*\n?", "", text, count=1)
+    match = re.search(r"^### ", without_heading, re.MULTILINE)
+    if not match:
+        return without_heading, []
+    preamble = without_heading[: match.start()]
+    chunks = re.split(r"(?=^### )", without_heading[match.start() :], flags=re.MULTILINE)
+    subsections: list[tuple[str, list[str]]] = []
+    for chunk in chunks:
+        if not chunk:
+            continue
+        chunk_lines = chunk.splitlines()
+        heading = _SUBSECTION_HEADING_RE.match(chunk_lines[0])
+        if not heading:
+            continue
+        content = chunk_lines[1:]
+        while content and content[-1] == "":
+            content.pop()
+        subsections.append((heading.group(1), content))
+    return preamble, subsections
+
+
+def _merge_subsections(
+    existing: list[tuple[str, list[str]]],
+    incoming: list[tuple[str, list[str]]],
+) -> list[tuple[str, list[str]]]:
+    existing_lines = {title: lines for title, lines in existing}
+    incoming_lines = {title: lines for title, lines in incoming}
+    order = [title for title, _ in existing]
+    for title in incoming_lines:
+        if title not in existing_lines:
+            _insert_subsection_title(order, title)
+
+    merged: list[tuple[str, list[str]]] = []
+    for title in order:
+        current = existing_lines.get(title, [])
+        new_lines = incoming_lines.get(title)
+        if new_lines is None:
+            merged.append((title, current))
+        elif title in _REPLACED_SUBSECTIONS:
+            merged.append((title, list(new_lines)))
+        else:
+            merged.append((title, _append_new_lines(current, new_lines)))
+    return merged
+
+
+def _insert_subsection_title(order: list[str], title: str) -> None:
+    if title in _CANONICAL_SUBSECTIONS:
+        rank = _CANONICAL_SUBSECTIONS.index(title)
+        for later in _CANONICAL_SUBSECTIONS[rank + 1 :]:
+            if later in order:
+                order.insert(order.index(later), title)
+                return
+    if "Net result" in order and title != "Net result":
+        order.insert(order.index("Net result"), title)
+        return
+    order.append(title)
+
+
+def _append_new_lines(current: list[str], new_lines: list[str]) -> list[str]:
+    """Keep existing lines and append incoming lines that are not already listed."""
+    present = {line.strip() for line in current}
+    merged = list(current)
+    for line in new_lines:
+        key = line.strip()
+        if not key or key in present:
+            continue
+        present.add(key)
+        merged.append(line)
+    return merged
+
+
+def _render_section(
+    sync_date: str,
+    preamble: str,
+    subsections: list[tuple[str, list[str]]],
+) -> str:
+    if not preamble:
+        preamble = "\n"
+    elif subsections and not preamble.endswith("\n"):
+        preamble += "\n"
+    blocks = ["\n".join([f"### {title}", *content, ""]) for title, content in subsections]
+    section = f"## {sync_date}\n{preamble}" + "\n".join(blocks)
+    if subsections and not section.endswith("\n\n"):
+        section += "\n"
+    return section
 
 
 def sync_pipeline(

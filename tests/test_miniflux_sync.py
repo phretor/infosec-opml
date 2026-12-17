@@ -1,5 +1,6 @@
 """Tests for the pure sync pipeline. No HTTP, no filesystem writes."""
 
+import re
 import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
@@ -9,6 +10,7 @@ import pytest
 from scripts.miniflux_sync import (
     NoChange,
     SyncOutput,
+    build_changelog_entry,
     normalize_opml,
     patch_readme,
     sync_pipeline,
@@ -267,3 +269,122 @@ def test_reorder_plus_removal_is_detected(
     assert result.folder_count == 1
     assert result.new_feeds_xml == normalize_opml(incoming)
     assert "### Removed" in result.new_changelog.split("## 2026-01-01")[0]
+
+
+def _changelog_with_same_date(*, removed: bool = True) -> str:
+    """Changelog that already has a heading for ``SYNC_DATE``."""
+    removed_block = ""
+    if removed:
+        removed_block = "### Removed\n- Retired Example (02 📩 Curated Editions)\n\n"
+    return (
+        "# Changelog\n\n"
+        f"## {SYNC_DATE.isoformat()}\n\n"
+        "### Added\n"
+        "- Already Listed (01 🚨 Alerts & Advisories)\n\n"
+        f"{removed_block}"
+        "### Net result\n"
+        "- 3 feeds across 2 nonempty flat folders\n\n"
+        "## 2026-01-01\n\n"
+        "### Changed\n"
+        "- Prior entry preserved below the new one\n"
+    )
+
+
+def test_sync_merges_entries_under_existing_same_date_heading(
+    current_feeds_xml: str, current_readme: str
+) -> None:
+    """Lines for a date that already has a heading join that section.
+
+    The sync date keeps a single heading, lines already under it stay, and the
+    sync's lines are added there.
+    """
+    changelog = _changelog_with_same_date()
+    older = "## 2026-01-01\n\n### Changed\n- Prior entry preserved below the new one\n"
+    incoming = (FIXTURES / "miniflux_added_folder.opml").read_text(encoding="utf-8")
+
+    result = sync_pipeline(incoming, current_feeds_xml, current_readme, changelog, SYNC_DATE)
+
+    assert isinstance(result, SyncOutput)
+    text = result.new_changelog
+    assert text.endswith(older)
+    head = text[: -len(older)]
+    assert head.count(f"## {SYNC_DATE.isoformat()}") == 1
+    assert head.count("### Added") == 1
+    assert head.count("### Removed") == 1
+    assert head.count("### Net result") == 1
+    assert "- Already Listed (01 🚨 Alerts & Advisories)" in head
+    assert "- Retired Example (02 📩 Curated Editions)" in head
+    assert "- Claroty Team82 (03 🏭 OT & ICS Security)" in head
+    assert head.index("Already Listed") < head.index("Claroty Team82")
+    assert head.index("### Added") < head.index("### Removed") < head.index("### Net result")
+    assert "- 4 feeds across 3 nonempty flat folders" in head
+    assert "- 3 feeds across 2 nonempty flat folders" not in head
+
+    removal = (FIXTURES / "miniflux_removed_folder.opml").read_text(encoding="utf-8")
+    removed_result = sync_pipeline(
+        removal,
+        current_feeds_xml,
+        current_readme,
+        _changelog_with_same_date(removed=False),
+        SYNC_DATE,
+    )
+    assert isinstance(removed_result, SyncOutput)
+    assert removed_result.new_changelog.endswith(older)
+    removed_head = removed_result.new_changelog[: -len(older)]
+    assert removed_head.count(f"## {SYNC_DATE.isoformat()}") == 1
+    assert "- Already Listed (01 🚨 Alerts & Advisories)" in removed_head
+    assert "- Risky Business (02 📩 Curated Editions)" in removed_head
+    assert removed_head.count("### Removed") == 1
+    assert "- 2 feeds across 1 nonempty flat folders" in removed_head
+
+
+def test_sync_prepends_changelog_heading_when_date_is_absent(
+    current_feeds_xml: str, current_readme: str, current_changelog: str
+) -> None:
+    """No heading for the sync date still prepends a new section."""
+    incoming = (FIXTURES / "miniflux_added_folder.opml").read_text(encoding="utf-8")
+
+    result = sync_pipeline(
+        incoming, current_feeds_xml, current_readme, current_changelog, SYNC_DATE
+    )
+
+    assert isinstance(result, SyncOutput)
+    entry = build_changelog_entry(
+        SYNC_DATE, result.added, result.removed, result.feed_count, result.folder_count
+    )
+    header_match = re.match(r"(#\s+Changelog\s*\n+)", current_changelog)
+    assert header_match is not None
+    rest = current_changelog[header_match.end() :]
+    assert result.new_changelog == f"{header_match.group(1)}{entry}\n{rest}"
+    assert result.new_changelog.count(f"## {SYNC_DATE.isoformat()}") == 1
+
+
+def test_sync_changelog_rerun_does_not_duplicate_entries(
+    current_feeds_xml: str, current_readme: str, current_changelog: str
+) -> None:
+    """Running the sync twice writes each changelog line once."""
+    incoming = (FIXTURES / "miniflux_added_folder.opml").read_text(encoding="utf-8")
+    bullet = "- Claroty Team82 (03 🏭 OT & ICS Security)"
+
+    first = sync_pipeline(incoming, current_feeds_xml, current_readme, current_changelog, SYNC_DATE)
+    assert isinstance(first, SyncOutput)
+    second = sync_pipeline(
+        incoming, current_feeds_xml, current_readme, first.new_changelog, SYNC_DATE
+    )
+    assert isinstance(second, SyncOutput)
+    assert second.new_changelog == first.new_changelog
+    assert first.new_changelog.count(f"## {SYNC_DATE.isoformat()}") == 1
+    assert first.new_changelog.count(bullet) == 1
+
+    dated = _changelog_with_same_date()
+    merged = sync_pipeline(incoming, current_feeds_xml, current_readme, dated, SYNC_DATE)
+    assert isinstance(merged, SyncOutput)
+    again = sync_pipeline(
+        incoming, current_feeds_xml, current_readme, merged.new_changelog, SYNC_DATE
+    )
+    assert isinstance(again, SyncOutput)
+    assert again.new_changelog == merged.new_changelog
+    assert merged.new_changelog.count(f"## {SYNC_DATE.isoformat()}") == 1
+    assert merged.new_changelog.count("- Already Listed (01 🚨 Alerts & Advisories)") == 1
+    assert merged.new_changelog.count(bullet) == 1
+    assert merged.new_changelog.count("- Retired Example (02 📩 Curated Editions)") == 1
