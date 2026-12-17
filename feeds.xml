@@ -744,9 +744,12 @@
       <outline text="Ahead of AI" title="Ahead of AI" type="rss" xmlUrl="https://magazine.sebastianraschka.com/feed" htmlUrl="https://magazine.sebastianraschka.com/"></outline>
       <outline text="AI as Normal Technology" title="AI as Normal Technology" type="rss" xmlUrl="https://www.normaltech.ai/feed" htmlUrl="https://www.normaltech.ai/"></outline>
       <outline text="AI News by Latent Space" title="AI News by Latent Space" type="rss" xmlUrl="https://latent.space/feeds/news.xml" htmlUrl="https://latent.space/"></outline>
+      <outline text="Ai2" title="Ai2" type="rss" xmlUrl="https://allenai.org/rss.xml" htmlUrl="https://allenai.org/blog"></outline>
       <outline text="Anthropic Engineering" title="Anthropic Engineering" type="rss" xmlUrl="https://rsshub.isrss.com/anthropic/engineering" htmlUrl="https://www.anthropic.com/engineering"></outline>
       <outline text="Anthropic News" title="Anthropic News" type="rss" xmlUrl="https://rsshub.isrss.com/anthropic/news" htmlUrl="https://www.anthropic.com/news"></outline>
+      <outline text="Apple Machine Learning Research" title="Apple Machine Learning Research" type="rss" xmlUrl="https://machinelearning.apple.com/rss.xml" htmlUrl="https://machinelearning.apple.com"></outline>
       <outline text="Apple Newsroom" title="Apple Newsroom" type="rss" xmlUrl="https://www.apple.com/newsroom/rss-feed.rss" htmlUrl="https://www.apple.com/newsroom/rss-feed.rss"></outline>
+      <outline text="AWS Machine Learning Blog" title="AWS Machine Learning Blog" type="rss" xmlUrl="https://aws.amazon.com/blogs/machine-learning/feed/" htmlUrl="https://aws.amazon.com/blogs/machine-learning/"></outline>
       <outline text="BBC News" title="BBC News" type="rss" xmlUrl="https://feeds.bbci.co.uk/news/technology/rss.xml" htmlUrl="https://www.bbc.co.uk/news/technology"></outline>
       <outline text="BD103's Blog" title="BD103's Blog" type="rss" xmlUrl="https://bd103.dev/feed.xml" htmlUrl="https://bd103.dev"></outline>
       <outline text="Boing Boing" title="Boing Boing" type="rss" xmlUrl="https://boingboing.net/feed" htmlUrl="https://boingboing.net/"></outline>
@@ -770,6 +773,8 @@
       <outline text="Features - Ars Technica" title="Features - Ars Technica" type="rss" xmlUrl="https://feeds.arstechnica.com/arstechnica/features" htmlUrl="https://arstechnica.com/"></outline>
       <outline text="GitHub Weekly Trending Repositories" title="GitHub Weekly Trending Repositories" type="rss" xmlUrl="https://mshibanami.github.io/GitHubTrendingRSS/weekly/all.xml" htmlUrl="https://mshibanami.github.io/GitHubTrendingRSS"></outline>
       <outline text="Gizmodo" title="Gizmodo" type="rss" xmlUrl="https://gizmodo.com/rss" htmlUrl="https://gizmodo.com/"></outline>
+      <outline text="Google DeepMind" title="Google DeepMind" type="rss" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/"></outline>
+      <outline text="Google Research" title="Google Research" type="rss" xmlUrl="https://research.google/blog/rss/" htmlUrl="https://research.google/blog/"></outline>
       <outline text="grack.com" title="grack.com" type="rss" xmlUrl="https://grack.com/atom.xml" htmlUrl="https://grack.com/"></outline>
       <outline text="Hacker News" title="Hacker News" type="rss" xmlUrl="https://news.ycombinator.com/rss" htmlUrl="https://news.ycombinator.com/"></outline>
       <outline text="HotHardware.com News Rss Feed" title="HotHardware.com News Rss Feed" type="rss" xmlUrl="https://hothardware.com/rss" htmlUrl="https://hothardware.com/rss"></outline>
@@ -791,8 +796,11 @@
       <outline text="MaskRay" title="MaskRay" type="rss" xmlUrl="https://maskray.me/blog/atom.xml" htmlUrl="https://maskray.me/blog/"></outline>
       <outline text="mcyoung" title="mcyoung" type="rss" xmlUrl="https://mcyoung.xyz/feed.xml" htmlUrl="https://mcyoung.xyz/"></outline>
       <outline text="Melatoni" title="Melatoni" type="rss" xmlUrl="https://nghiant3223.github.io/feed.xml" htmlUrl="https://nghiant3223.github.io/"></outline>
+      <outline text="Microsoft Research" title="Microsoft Research" type="rss" xmlUrl="https://www.microsoft.com/en-us/research/feed/" htmlUrl="https://www.microsoft.com/en-us/research/"></outline>
+      <outline text="Mistral AI" title="Mistral AI" type="rss" xmlUrl="https://mistral.ai/news/rss" htmlUrl="https://mistral.ai/"></outline>
       <outline text="Netflix TechBlog - Medium" title="Netflix TechBlog - Medium" type="rss" xmlUrl="https://techblog.netflix.com/feeds/posts/default" htmlUrl="https://netflixtechblog.com/?source=rss----2615bd06b42e---4"></outline>
       <outline text="News from Google" title="News from Google" type="rss" xmlUrl="https://blog.google/rss" htmlUrl="https://blog.google/"></outline>
+      <outline text="NVIDIA Blog" title="NVIDIA Blog" type="rss" xmlUrl="https://blogs.nvidia.com/feed/" htmlUrl="https://blogs.nvidia.com/"></outline>
       <outline text="NYT &gt; Technology" title="NYT &gt; Technology" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml" htmlUrl="https://www.nytimes.com/section/technology"></outline>
       <outline text="oddlama's blog" title="oddlama's blog" type="rss" xmlUrl="https://oddlama.org/atom.xml" htmlUrl="https://oddlama.org"></outline>
       <outline text="offlinemark" title="offlinemark" type="rss" xmlUrl="https://offlinemark.com/feed/" htmlUrl="https://offlinemark.com/"></outline>
