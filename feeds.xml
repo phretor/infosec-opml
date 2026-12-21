@@ -563,6 +563,7 @@
     </outline>
     <outline text="14 🗞️ Security News &amp; Reporting">
       <outline text="404 Media" title="404 Media" type="rss" xmlUrl="https://www.404media.co/rss" htmlUrl="https://www.404media.co/"></outline>
+      <outline text="All Cyber News articles" title="All Cyber News articles" type="rss" xmlUrl="https://allcybernews.com/articles/feed.xml" htmlUrl="https://allcybernews.com/articles/"></outline>
       <outline text="Ars Technica - All content" title="Ars Technica - All content" type="rss" xmlUrl="https://feeds.arstechnica.com/arstechnica/index/" htmlUrl="https://arstechnica.com/"></outline>
       <outline text="Articles RSS Feed" title="Articles RSS Feed" type="rss" xmlUrl="https://www.cshub.com/rss/articles" htmlUrl="https://www.cshub.com/rss/articles"></outline>
       <outline text="bellingcat" title="bellingcat" type="rss" xmlUrl="https://www.bellingcat.com/feed/" htmlUrl="https://www.bellingcat.com/"></outline>
