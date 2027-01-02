@@ -607,6 +607,7 @@
       <outline text="The Hacker News" title="The Hacker News" type="rss" xmlUrl="https://feeds.feedburner.com/TheHackersNews" htmlUrl="https://thehackernews.com/"></outline>
       <outline text="The Record from Recorded Future News" title="The Record from Recorded Future News" type="rss" xmlUrl="https://therecord.media/feed/" htmlUrl="https://therecord.media/feed"></outline>
       <outline text="Threatpost" title="Threatpost" type="rss" xmlUrl="https://threatpost.com/feed" htmlUrl="https://threatpost.com/"></outline>
+      <outline text="Vulsent" title="Vulsent" type="rss" xmlUrl="https://vulsent.com/feed/" htmlUrl="https://vulsent.com/"></outline>
       <outline text="www.theregister.com - Articles" title="www.theregister.com - Articles" type="rss" xmlUrl="https://api.theregister.com/api/v1/article?orderBy=published&amp;site_id=2&amp;remapper=rss" htmlUrl="https://www.theregister.com/"></outline>
       <outline text="www.theregister.com - Articles" title="www.theregister.com - Articles" type="rss" xmlUrl="https://www.theregister.co.uk/security/headlines.atom" htmlUrl="https://www.theregister.com/"></outline>
     </outline>
